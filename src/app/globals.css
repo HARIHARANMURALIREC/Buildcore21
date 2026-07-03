@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #121212;
+  --color-surface: #212121;
+  --color-foreground: #E0E0E0;
+  --color-accent: #00FF87;
+  
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #121212;
+  --foreground: #E0E0E0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  @apply antialiased;
+}
+
+.glass-panel {
+  background: rgba(33, 33, 33, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  /* Hide UI elements not meant for printing */
+  nav, aside, button, .print-hidden {
+    display: none !important;
+  }
+  
+  /* Reset body styles for print */
+  body {
+    background-color: white !important;
+    color: black !important;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Make the main layout fill the page */
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Force background colors and dark theme specifically for the report container */
+  #pdf-report-container {
+    background-color: #0a0a0a !important;
+    color: white !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    padding: 20px !important;
+  }
+
+  /* Ensure text remains legible */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

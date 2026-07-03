@@ -1,0 +1,875 @@
+{
+  "phases": [
+    {
+      "id": 1,
+      "label": "Foundation",
+      "levelName": "LEVEL B1",
+      "elevation": "-3.50 m",
+      "slabThickness": "300 mm",
+      "concrete": "M40",
+      "area": "2,800 m²",
+      "tasks": [
+        {
+          "id": 11,
+          "text": "Excavation & Backfilling",
+          "status": "Done",
+          "progress": 100,
+          "startDate": "2026-05-01",
+          "targetDate": "2026-05-15",
+          "actualEndDate": "2026-05-18"
+        },
+        {
+          "id": 12,
+          "text": "Raft Foundation Pouring",
+          "status": "Done",
+          "progress": 100,
+          "startDate": "2026-05-16",
+          "targetDate": "2026-05-25",
+          "actualEndDate": "2026-05-24"
+        }
+      ],
+      "financials": {
+        "estimatedCost": "₹ 1,25,00,000",
+        "committedCost": "₹ 1,30,50,000",
+        "budgetUsage": 104.4,
+        "totalAmount": "₹ 1,30,50,000",
+        "boqItems": [
+          {
+            "name": "Earthwork Excavation",
+            "qty": "4,245.00",
+            "unit": "m³",
+            "rate": "350.00",
+            "amount": "14,85,750"
+          },
+          {
+            "name": "PCC (M10)",
+            "qty": "445.00",
+            "unit": "m³",
+            "rate": "6,250.00",
+            "amount": "27,81,250"
+          },
+          {
+            "name": "RCC (M40) Raft",
+            "qty": "812.40",
+            "unit": "m³",
+            "rate": "9,750.00",
+            "amount": "79,20,900"
+          },
+          {
+            "name": "Reinforcement Steel",
+            "qty": "135.60",
+            "unit": "ton",
+            "rate": "63,500.00",
+            "amount": "86,10,600"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "label": "Sub-structure",
+      "levelName": "LEVEL G",
+      "elevation": "0.00 m",
+      "slabThickness": "200 mm",
+      "concrete": "M30",
+      "area": "2,600 m²",
+      "tasks": [
+        {
+          "id": 21,
+          "text": "Retaining Walls",
+          "status": "Review",
+          "progress": 90,
+          "startDate": "2026-06-01",
+          "targetDate": "2026-06-15"
+        },
+        {
+          "id": 22,
+          "text": "Ground Floor Slab",
+          "status": "Done",
+          "progress": 100,
+          "startDate": "2026-06-16",
+          "targetDate": "2026-06-20",
+          "actualEndDate": "2026-06-20"
+        }
+      ],
+      "financials": {
+        "estimatedCost": "₹ 2,10,45,000",
+        "committedCost": "₹ 1,95,20,500",
+        "budgetUsage": 92.7,
+        "totalAmount": "₹ 1,95,20,500",
+        "boqItems": [
+          {
+            "name": "RCC (M30) Walls",
+            "qty": "612.40",
+            "unit": "m³",
+            "rate": "9,050.00",
+            "amount": "55,42,220"
+          },
+          {
+            "name": "Reinforcement Steel",
+            "qty": "110.60",
+            "unit": "ton",
+            "rate": "63,500.00",
+            "amount": "70,23,100"
+          },
+          {
+            "name": "Formwork",
+            "qty": "3,980.00",
+            "unit": "m²",
+            "rate": "650.00",
+            "amount": "25,87,000"
+          },
+          {
+            "name": "Waterproofing",
+            "qty": "2,600.00",
+            "unit": "m²",
+            "rate": "450.00",
+            "amount": "11,70,000"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "label": "Super-structure",
+      "levelName": "LEVEL 03",
+      "elevation": "+10.20 m",
+      "slabThickness": "150 mm",
+      "concrete": "M25",
+      "area": "2,450 m²",
+      "tasks": [
+        {
+          "id": 31,
+          "text": "Column Casting – Level 3",
+          "status": "Done",
+          "progress": 100,
+          "startDate": "2026-06-21",
+          "targetDate": "2026-06-28",
+          "actualEndDate": "2026-06-25"
+        },
+        {
+          "id": 32,
+          "text": "Slab Shuttering – Level 3",
+          "status": "In Progress",
+          "progress": 45,
+          "startDate": "2026-06-23",
+          "targetDate": "2026-06-30"
+        },
+        {
+          "id": 33,
+          "text": "Beam Reinforcement",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-06-26",
+          "targetDate": "2026-07-02"
+        }
+      ],
+      "financials": {
+        "estimatedCost": "₹ 8,76,45,320",
+        "committedCost": "₹ 6,34,21,500",
+        "budgetUsage": 72.3,
+        "totalAmount": "₹ 1,08,30,100",
+        "boqItems": [
+          {
+            "name": "PCC (M10)",
+            "qty": "245.00",
+            "unit": "m³",
+            "rate": "6,250.00",
+            "amount": "15,31,250"
+          },
+          {
+            "name": "RCC (M25)",
+            "qty": "512.40",
+            "unit": "m³",
+            "rate": "8,750.00",
+            "amount": "44,89,000"
+          },
+          {
+            "name": "Reinforcement Steel",
+            "qty": "48.60",
+            "unit": "ton",
+            "rate": "63,500.00",
+            "amount": "30,87,100"
+          },
+          {
+            "name": "Formwork",
+            "qty": "1,980.00",
+            "unit": "m²",
+            "rate": "650.00",
+            "amount": "12,87,000"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "label": "MEP Rough-in",
+      "levelName": "LEVEL 04",
+      "elevation": "+13.60 m",
+      "slabThickness": "150 mm",
+      "concrete": "M25",
+      "area": "2,450 m²",
+      "tasks": [
+        {
+          "id": 41,
+          "text": "HVAC Ducting",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-07-05",
+          "targetDate": "2026-07-20"
+        },
+        {
+          "id": 42,
+          "text": "Electrical Conduits",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-07-10",
+          "targetDate": "2026-07-25"
+        }
+      ],
+      "financials": {
+        "estimatedCost": "₹ 4,50,00,000",
+        "committedCost": "₹ 1,12,50,000",
+        "budgetUsage": 25,
+        "totalAmount": "₹ 1,12,50,000",
+        "boqItems": [
+          {
+            "name": "HVAC Ducts (GI)",
+            "qty": "1,200.00",
+            "unit": "sqm",
+            "rate": "1,150.00",
+            "amount": "13,80,000"
+          },
+          {
+            "name": "PVC Conduits 25mm",
+            "qty": "5,000.00",
+            "unit": "rm",
+            "rate": "45.00",
+            "amount": "2,25,000"
+          },
+          {
+            "name": "Copper Cables 4sqmm",
+            "qty": "3,000.00",
+            "unit": "rm",
+            "rate": "120.00",
+            "amount": "3,60,000"
+          },
+          {
+            "name": "Fire Sprinkler Pipes",
+            "qty": "800.00",
+            "unit": "rm",
+            "rate": "850.00",
+            "amount": "6,80,000"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "label": "Finishes",
+      "levelName": "LEVEL 05",
+      "elevation": "+17.00 m",
+      "slabThickness": "150 mm",
+      "concrete": "M25",
+      "area": "2,450 m²",
+      "tasks": [
+        {
+          "id": 51,
+          "text": "Plastering",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-08-01",
+          "targetDate": "2026-08-15"
+        },
+        {
+          "id": 52,
+          "text": "Flooring",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-08-10",
+          "targetDate": "2026-08-25"
+        }
+      ],
+      "financials": {
+        "estimatedCost": "₹ 3,20,00,000",
+        "committedCost": "₹ 45,00,000",
+        "budgetUsage": 14,
+        "totalAmount": "₹ 45,00,000",
+        "boqItems": [
+          {
+            "name": "Internal Plaster",
+            "qty": "8,500.00",
+            "unit": "sqm",
+            "rate": "250.00",
+            "amount": "21,25,000"
+          },
+          {
+            "name": "Vitrified Tiles",
+            "qty": "2,400.00",
+            "unit": "sqm",
+            "rate": "1,200.00",
+            "amount": "28,80,000"
+          },
+          {
+            "name": "Gypsum False Ceiling",
+            "qty": "2,200.00",
+            "unit": "sqm",
+            "rate": "850.00",
+            "amount": "18,70,000"
+          },
+          {
+            "name": "Primer & Paint",
+            "qty": "8,500.00",
+            "unit": "sqm",
+            "rate": "180.00",
+            "amount": "15,30,000"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "label": "Handover",
+      "levelName": "ROOF",
+      "elevation": "+20.40 m",
+      "slabThickness": "120 mm",
+      "concrete": "M20",
+      "area": "2,450 m²",
+      "tasks": [
+        {
+          "id": 61,
+          "text": "Final Inspection",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-09-01",
+          "targetDate": "2026-09-05"
+        },
+        {
+          "id": 62,
+          "text": "Client Walkthrough",
+          "status": "To Do",
+          "progress": 0,
+          "startDate": "2026-09-06",
+          "targetDate": "2026-09-10"
+        }
+      ],
+      "financials": {
+        "estimatedCost": "₹ 50,00,000",
+        "committedCost": "₹ 0",
+        "budgetUsage": 0,
+        "totalAmount": "₹ 0",
+        "boqItems": [
+          {
+            "name": "Roof Waterproofing",
+            "qty": "2,450.00",
+            "unit": "sqm",
+            "rate": "650.00",
+            "amount": "15,92,500"
+          },
+          {
+            "name": "Solar Panel Mounts",
+            "qty": "1.00",
+            "unit": "LS",
+            "rate": "5,00,000.00",
+            "amount": "5,00,000"
+          },
+          {
+            "name": "Site Cleanup",
+            "qty": "1.00",
+            "unit": "LS",
+            "rate": "2,50,000.00",
+            "amount": "2,50,000"
+          }
+        ]
+      }
+    }
+  ],
+  "qcItems": [
+    {
+      "id": 1,
+      "type": "Defect",
+      "description": "Honeycombing in Column C12",
+      "location": "Level B1, Grid A-4",
+      "severity": "High",
+      "status": "Resolved",
+      "assignee": "Arjun P.",
+      "dateReported": "2026-06-20",
+      "beforePhotoUrl": "/defect_before_1782379203837.png",
+      "afterPhotoUrl": "/defect_after_1782379235914.png"
+    },
+    {
+      "id": 2,
+      "type": "Defect",
+      "description": "Water seepage near lift pit",
+      "location": "Level B1, Lift Core",
+      "severity": "High",
+      "status": "In Progress",
+      "assignee": "Rahul K.",
+      "dateReported": "2026-06-22",
+      "beforePhotoUrl": "/defect_before_1782379203837.png"
+    },
+    {
+      "id": 3,
+      "type": "Approval",
+      "description": "Rebar Inspection for Raft",
+      "location": "Level B1",
+      "severity": "Low",
+      "status": "Resolved",
+      "assignee": "Vikram S.",
+      "dateReported": "2026-06-18",
+      "photoUrl": "/approval_rebar_1782379250588.png"
+    }
+  ],
+  "labors": [
+    {
+      "id": 1,
+      "name": "Ram Singh",
+      "category": "Skilled",
+      "trade": "Mason",
+      "status": "Active",
+      "shift": "Day",
+      "dailyWage": 800,
+      "daysWorked": 24,
+      "totalPaid": 15000
+    },
+    {
+      "id": 2,
+      "name": "Ali Khan",
+      "category": "Operator",
+      "trade": "Crane Operator",
+      "status": "Active",
+      "shift": "Day",
+      "dailyWage": 1200,
+      "daysWorked": 22,
+      "totalPaid": 25000
+    },
+    {
+      "id": 3,
+      "name": "Manoj Kumar",
+      "category": "Unskilled",
+      "trade": "Helper",
+      "status": "Absent",
+      "shift": "Day",
+      "dailyWage": 500,
+      "daysWorked": 18,
+      "totalPaid": 5000
+    },
+    {
+      "id": 4,
+      "name": "David Raj",
+      "category": "Skilled",
+      "trade": "Electrician",
+      "status": "Active",
+      "shift": "Day",
+      "dailyWage": 900,
+      "daysWorked": 25,
+      "totalPaid": 18000
+    },
+    {
+      "id": 5,
+      "name": "Sunil Sharma",
+      "category": "Supervisor",
+      "trade": "Site Supervisor",
+      "status": "Active",
+      "shift": "Day",
+      "dailyWage": 1500,
+      "daysWorked": 26,
+      "totalPaid": 39000
+    },
+    {
+      "id": 6,
+      "name": "Karthik",
+      "category": "Skilled",
+      "trade": "Carpenter",
+      "status": "Active",
+      "shift": "Day",
+      "dailyWage": 850,
+      "daysWorked": 20,
+      "totalPaid": 10000
+    },
+    {
+      "id": 7,
+      "name": "Muthu",
+      "category": "Unskilled",
+      "trade": "Helper",
+      "status": "Active",
+      "shift": "Night",
+      "dailyWage": 600,
+      "daysWorked": 25,
+      "totalPaid": 12000
+    },
+    {
+      "id": 1782387397951,
+      "name": "New Worker 8",
+      "category": "Unskilled",
+      "trade": "General Helper",
+      "status": "Active",
+      "shift": "Day",
+      "dailyWage": 500,
+      "daysWorked": 0,
+      "totalPaid": 0
+    }
+  ],
+  "equipment": [
+    {
+      "id": 1,
+      "name": "Tower Crane TC-1",
+      "type": "Crane",
+      "status": "Active",
+      "location": "Core A",
+      "operator": "Ali Khan"
+    },
+    {
+      "id": 2,
+      "name": "Excavator EX-04",
+      "type": "Earthmoving",
+      "status": "Maintenance",
+      "location": "Zone B",
+      "operator": "Pending"
+    },
+    {
+      "id": 3,
+      "name": "Concrete Pump CP-2",
+      "type": "Pumping",
+      "status": "Idle",
+      "location": "Zone C",
+      "operator": "Kumar"
+    },
+    {
+      "id": 4,
+      "name": "Forklift FL-1",
+      "type": "Material Handling",
+      "status": "Active",
+      "location": "Storage A",
+      "operator": "Ramesh"
+    }
+  ],
+  "safetyIncidents": [
+    {
+      "id": 1,
+      "date": "2026-06-24",
+      "type": "Near Miss",
+      "severity": "High",
+      "description": "Dropped object from scaffolding on Level 2",
+      "status": "Investigating"
+    },
+    {
+      "id": 2,
+      "date": "2026-06-20",
+      "type": "Minor Injury",
+      "severity": "Low",
+      "description": "Worker tripped over loose cables in Zone B",
+      "status": "Closed"
+    },
+    {
+      "id": 3,
+      "date": "2026-06-25",
+      "type": "Hazard",
+      "severity": "Medium",
+      "description": "Missing edge protection near lift shaft Level 4",
+      "status": "Open"
+    }
+  ],
+  "safetyInspections": [
+    {
+      "date": "2026-06-25",
+      "inspector": "Project Manager",
+      "zone": "jacket",
+      "status": "Failed",
+      "notes": "failed to wear jacket",
+      "id": "insp-1782396895048"
+    },
+    {
+      "date": "2026-06-25",
+      "inspector": "Project Manager",
+      "zone": "safety hazard",
+      "status": "Failed",
+      "notes": "failed to weR SHOES",
+      "id": "insp-1782386413910"
+    },
+    {
+      "date": "2026-06-25",
+      "inspector": "Project Manager",
+      "zone": "scaffolding l4",
+      "status": "Passed",
+      "notes": "",
+      "id": "insp-1782386377060"
+    },
+    {
+      "date": "2026-06-25",
+      "inspector": "Project Manager",
+      "zone": "scaffolding",
+      "status": "Passed",
+      "notes": "",
+      "id": "insp-1782386357726"
+    },
+    {
+      "id": "insp-1",
+      "date": "2026-06-25",
+      "inspector": "Arjun Prakash",
+      "zone": "Zone A PPE Check",
+      "status": "Passed"
+    },
+    {
+      "id": "insp-2",
+      "date": "2026-06-25",
+      "inspector": "Vikram Singh",
+      "zone": "Scaffolding Level 4",
+      "status": "Failed",
+      "notes": "Missing toe boards on north side"
+    }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "name": "Foundation_Plan_v2.dwg",
+      "type": "dwg",
+      "category": "Blueprints",
+      "size": "14.2 MB",
+      "uploadDate": "2026-06-10",
+      "uploadedBy": "Arjun P."
+    },
+    {
+      "id": 2,
+      "name": "Structural_Approval.pdf",
+      "type": "pdf",
+      "category": "Permits",
+      "size": "2.4 MB",
+      "uploadDate": "2026-06-12",
+      "uploadedBy": "Vikram S."
+    },
+    {
+      "id": 3,
+      "name": "RFI_042_Column_Specs.pdf",
+      "type": "pdf",
+      "category": "RFIs",
+      "size": "1.1 MB",
+      "uploadDate": "2026-06-22",
+      "uploadedBy": "Rahul K."
+    },
+    {
+      "id": 4,
+      "name": "Subcontractor_Agreement.docx",
+      "type": "docx",
+      "category": "Contracts",
+      "size": "4.5 MB",
+      "uploadDate": "2026-05-15",
+      "uploadedBy": "Finance Dept"
+    },
+    {
+      "id": 5,
+      "name": "Electrical_Layout_L1.dwg",
+      "type": "dwg",
+      "category": "Blueprints",
+      "size": "8.7 MB",
+      "uploadDate": "2026-06-18",
+      "uploadedBy": "David Raj"
+    }
+  ],
+  "sites": [
+    {
+      "id": "site-1",
+      "name": "Cyber City Block A",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "site-2",
+      "name": "Downtown Metro Station",
+      "location": "Mumbai"
+    },
+    {
+      "id": "site-3",
+      "name": "Tech Park Phase 2",
+      "location": "Hyderabad"
+    }
+  ],
+  "dailyReports": [
+    {
+      "id": 1782396842359,
+      "date": "2026-06-25",
+      "supervisor": "rahul",
+      "activities": "steel",
+      "status": "Approved",
+      "taskId": 52,
+      "inventoryUsage": {
+        "itemId": "inv-2",
+        "qty": 1000
+      }
+    },
+    {
+      "id": 1782396683863,
+      "date": "2026-06-25",
+      "supervisor": "rahul",
+      "activities": "completed",
+      "status": "Rejected",
+      "taskId": 52,
+      "inventoryUsage": {
+        "itemId": "inv-2",
+        "qty": 20
+      }
+    },
+    {
+      "id": 1782386041945,
+      "date": "2026-06-25",
+      "supervisor": "sunil",
+      "activities": "comp",
+      "status": "Rejected",
+      "taskId": 32,
+      "inventoryUsage": {
+        "itemId": "inv-5",
+        "qty": 10
+      }
+    },
+    {
+      "id": 1782385090911,
+      "date": "2026-06-24",
+      "supervisor": "sunil sharma",
+      "activities": "completed",
+      "status": "Rejected"
+    },
+    {
+      "id": 1,
+      "date": "2026-06-24",
+      "supervisor": "Sunil Sharma",
+      "activities": "Completed column casting for Level 1 grid A-C. Received 10 tons of TMT steel.",
+      "status": "Approved",
+      "photoUrl": "true"
+    },
+    {
+      "id": 2,
+      "date": "2026-06-25",
+      "supervisor": "Sunil Sharma",
+      "activities": "Started shuttering for Level 2 slab. Rain delayed work by 2 hours in the afternoon.",
+      "status": "Rejected",
+      "photoUrl": "true"
+    }
+  ],
+  "inventoryItems": [
+    {
+      "id": "inv-1",
+      "name": "Portland Cement (OPC 53)",
+      "category": "Materials",
+      "quantity": 400,
+      "unit": "Bags",
+      "minThreshold": 500,
+      "lastRestocked": "2026-06-20"
+    },
+    {
+      "id": "inv-2",
+      "name": "TMT Steel Bars (12mm)",
+      "category": "Materials",
+      "quantity": 12000,
+      "unit": "kg",
+      "minThreshold": 5000,
+      "lastRestocked": "2026-06-22"
+    },
+    {
+      "id": "inv-3",
+      "name": "River Sand",
+      "category": "Materials",
+      "quantity": 80,
+      "unit": "Tons",
+      "minThreshold": 20,
+      "lastRestocked": "2026-06-18"
+    },
+    {
+      "id": "inv-4",
+      "name": "Safety Helmets",
+      "category": "PPE",
+      "quantity": 45,
+      "unit": "Units",
+      "minThreshold": 50,
+      "lastRestocked": "2026-05-10"
+    },
+    {
+      "id": "inv-5",
+      "name": "Diesel",
+      "category": "Fuel",
+      "quantity": 200,
+      "unit": "Liters",
+      "minThreshold": 500,
+      "lastRestocked": "2026-06-24"
+    }
+  ],
+  "bills": [
+    {
+      "id": "RA-005",
+      "date": "2026-06-25",
+      "phaseId": 3,
+      "totalAmount": "₹ 1,08,30,100",
+      "status": "Generated"
+    },
+    {
+      "id": "RA-004",
+      "date": "2026-06-25",
+      "phaseId": 3,
+      "totalAmount": "₹ 1,08,30,100",
+      "status": "Generated"
+    },
+    {
+      "id": "RA-003",
+      "date": "2026-06-25",
+      "phaseId": 3,
+      "totalAmount": "₹ 1,08,30,100",
+      "status": "Generated"
+    },
+    {
+      "id": "RA-001",
+      "date": "2026-05-15",
+      "phaseId": 1,
+      "totalAmount": "₹ 1,30,50,000",
+      "status": "Paid"
+    },
+    {
+      "id": "RA-002",
+      "date": "2026-06-10",
+      "phaseId": 2,
+      "totalAmount": "₹ 1,95,20,500",
+      "status": "Generated"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1782396895049",
+      "message": "Safety Inspection Failed at jacket!",
+      "type": "alert",
+      "timestamp": "2026-06-25T14:14:55.049Z",
+      "isRead": true
+    },
+    {
+      "id": "notif-1782396842359",
+      "message": "New Daily Report logged by rahul",
+      "type": "info",
+      "timestamp": "2026-06-25T14:14:02.359Z",
+      "isRead": true
+    },
+    {
+      "id": "notif-1782396683863",
+      "message": "New Daily Report logged by rahul",
+      "type": "info",
+      "timestamp": "2026-06-25T14:11:23.863Z",
+      "isRead": true
+    },
+    {
+      "id": "notif-1782386413910",
+      "message": "Safety Inspection Failed at safety hazard!",
+      "type": "alert",
+      "timestamp": "2026-06-25T11:20:13.910Z",
+      "isRead": true
+    },
+    {
+      "id": "notif-1782386041945",
+      "message": "New Daily Report logged by sunil",
+      "type": "info",
+      "timestamp": "2026-06-25T11:14:01.945Z",
+      "isRead": true
+    },
+    {
+      "id": "notif-1",
+      "message": "Project timeline updated by Admin",
+      "type": "info",
+      "timestamp": "2026-06-25T11:01:05.063Z",
+      "isRead": true
+    }
+  ]
+}
