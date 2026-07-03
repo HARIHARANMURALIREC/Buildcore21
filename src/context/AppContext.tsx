@@ -364,6 +364,7 @@ export const initialPhasesData: PhaseData[] = [
 
 interface AppContextType {
   phases: PhaseData[];
+  setPhases: React.Dispatch<React.SetStateAction<PhaseData[]>>;
   activePhaseIndex: number;
   setActivePhaseIndex: (index: number) => void;
   activePhaseData: PhaseData;
@@ -589,6 +590,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     <AppContext.Provider 
       value={{ 
         phases,
+        setPhases,
         activePhaseIndex, 
         setActivePhaseIndex,
         activePhaseData: phases[activePhaseIndex],

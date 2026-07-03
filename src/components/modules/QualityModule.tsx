@@ -50,13 +50,13 @@ export default function QualityModule() {
     
     const newQCItem: QCItem = {
       id: Date.now(),
-      date: new Date().toISOString().split('T')[0],
+      dateReported: new Date().toISOString().split('T')[0],
       location: 'Unspecified',
       description: newDefectDesc,
       severity: newDefectSev,
       status: 'Open',
       assignee: 'Unassigned',
-      photos: 0
+      type: 'Defect',
     };
     
     setQcItems([newQCItem, ...qcItems]);

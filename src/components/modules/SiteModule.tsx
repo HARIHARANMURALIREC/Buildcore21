@@ -19,7 +19,7 @@ export default function SiteModule() {
   const activeLabors = labors.filter(l => l.status === 'Active').length;
   const totalLabors = labors.length;
 
-  const handleApproveReport = (reportId: string) => {
+  const handleApproveReport = (reportId: number) => {
     const report = dailyReports.find(r => r.id === reportId);
     if (!report) return;
 

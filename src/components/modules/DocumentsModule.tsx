@@ -104,7 +104,7 @@ export default function DocumentsModule() {
                   setShowUploadModal(false);
                   setNewDocName('');
                 } else if (!setDocuments) {
-                  addNotification('setDocuments not available in context', 'error');
+                  addNotification('setDocuments not available in context', 'alert');
                 }
               }} className="flex flex-col gap-4">
                 <div>
